@@ -36,8 +36,6 @@ redcap_report_generator requires a template document to be provided under argume
                         Redcap field where generated document is to be
                         uploaded to
 
-
-
 To get help on terminal, type 
  `$ redcap_report_generate --help`
 
@@ -47,10 +45,10 @@ The template document created by the user should contain the variable name in pl
 
 Example template document:
 
->  Name: 	dl_first_name dl_last_name
->  Date of Birth:  dl_dob
->  Age: dl_age
->  Date of Evaluation: dl_date
+>  Name: 	dl_first_name dl_last_name |
+>  Date of Birth:  dl_dob |
+>  Age: dl_age |
+>  Date of Evaluation: dl_date |
 >  This report shows his/her basic demography.
 
 > $ redcap_report_generate -k {REDCap API KEY} -r dl_first_name,dl_last_name,dl_dob,dl_date,dl_age -f {PATH TO TEMPLATE DOCUMENT} -p {PARTICIPANT_ID} -d {DESTINATION FOR WORD FILE TO BE SAVED} -u {FIELD NAME FOR FILE UPLOAD}
@@ -59,10 +57,10 @@ After running the above command, the document saved would contain the values cor
 
 Example output after running redcap_report_generator:
 
- > Name: 	John Doe
->  Date of Birth:  12/31/2000
->  Age: 17.3
->  Date of Evaluation: 2018/04/09
+ > Name: 	John Doe |
+>  Date of Birth:  12/31/2000 |
+>  Age: 17.3 |
+>  Date of Evaluation: 2018/04/09 |
 >  This report shows his basic demography.
 
 The filename of the document would be the Participant ID provided(participant_id.docx).
